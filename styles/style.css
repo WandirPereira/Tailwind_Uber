@@ -1,0 +1,9 @@
+@import "tailwindcss";
+/* @tailwind base;
+@tailwind components;
+@tailwind utilities; */
+
+@theme {
+--background-image-uber: url('../src/assets/bguber.png');
+--background-image-city: url('../src/assets/bg-city.png');
+}

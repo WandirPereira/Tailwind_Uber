@@ -1,0 +1,22 @@
+# Node modules
+node_modules/
+
+# Tailwind CSS output file (if generated in a specific location)
+# For example, if your output CSS is in assets/css/tailwind.css
+assets/css/tailwind.css
+
+# Build output directory (if applicable)
+# For example, if your build process generates files into a 'dist' directory
+dist/
+
+# Editor/IDE specific files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Log files
+*.log
+
+# Environment variables
+.env
